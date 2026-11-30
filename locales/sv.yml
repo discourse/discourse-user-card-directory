@@ -5,3 +5,10 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: Visar användarkatalogen som ett rutnät med användarkort
+    settings:
+      hide_current_user: Dölj alltid den inloggade användaren i rutnätet
+      show_stats: Visa statistik under varje användarkort
+  show_cards: Visa som användarkort
+  show_table: Visa som tabell
